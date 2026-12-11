@@ -1,0 +1,186 @@
+{
+    "id_2": {
+        "price": 620,
+        "description": "Filipino oxtail-style peanut stew.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/beef-kare-kare-2-1796954397.jpg",
+        "item_id": 2,
+        "name": "Beef Kare-Kare",
+        "updated_at": "2026-12-11 03:30:53"
+    },
+    "name_beef kare-kare": {
+        "price": 620,
+        "description": "Filipino oxtail-style peanut stew.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/beef-kare-kare-2-1796954397.jpg",
+        "item_id": 2,
+        "name": "Beef Kare-Kare",
+        "updated_at": "2026-12-11 03:30:53"
+    },
+    "id_1": {
+        "price": 780,
+        "description": "Crispy pork knuckle served with dipping sauce.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/crispy-pata-1-1796956293.jpg",
+        "item_id": 1,
+        "name": "Crispy Pata",
+        "updated_at": "2026-12-11 03:31:35"
+    },
+    "name_crispy pata": {
+        "price": 780,
+        "description": "Crispy pork knuckle served with dipping sauce.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/crispy-pata-1-1796956293.jpg",
+        "item_id": 1,
+        "name": "Crispy Pata",
+        "updated_at": "2026-12-11 03:31:35"
+    },
+    "id_3": {
+        "price": 690,
+        "description": "Grilled salmon with house sides.",
+        "is_sold_out": 1,
+        "image": "assets\/images\/uploads\/grilled-salmon-3-1796956317.jpg",
+        "item_id": 3,
+        "name": "Grilled Salmon",
+        "updated_at": "2026-12-11 03:34:41"
+    },
+    "name_grilled salmon": {
+        "price": 690,
+        "description": "Grilled salmon with house sides.",
+        "is_sold_out": 1,
+        "image": "assets\/images\/uploads\/grilled-salmon-3-1796956317.jpg",
+        "item_id": 3,
+        "name": "Grilled Salmon",
+        "updated_at": "2026-12-11 03:34:41"
+    },
+    "id_4": {
+        "price": 280,
+        "description": "Fresh greens with Caesar dressing.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/caesar-salad-4-1796956339.jpg",
+        "item_id": 4,
+        "name": "Caesar Salad",
+        "updated_at": "2026-12-11 03:32:19"
+    },
+    "name_caesar salad": {
+        "price": 280,
+        "description": "Fresh greens with Caesar dressing.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/caesar-salad-4-1796956339.jpg",
+        "item_id": 4,
+        "name": "Caesar Salad",
+        "updated_at": "2026-12-11 03:32:19"
+    },
+    "id_6": {
+        "price": 180,
+        "description": "Creamy mushroom soup.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/mushroom-soup-6-1796956361.jpg",
+        "item_id": 6,
+        "name": "Mushroom Soup",
+        "updated_at": "2026-12-11 03:32:41"
+    },
+    "name_mushroom soup": {
+        "price": 180,
+        "description": "Creamy mushroom soup.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/mushroom-soup-6-1796956361.jpg",
+        "item_id": 6,
+        "name": "Mushroom Soup",
+        "updated_at": "2026-12-11 03:32:41"
+    },
+    "id_5": {
+        "price": 390,
+        "description": "Shrimp in a sour Filipino broth.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/sinigang-na-hipon-5-1796956376.jpg",
+        "item_id": 5,
+        "name": "Sinigang na Hipon",
+        "updated_at": "2026-12-11 03:32:56"
+    },
+    "name_sinigang na hipon": {
+        "price": 390,
+        "description": "Shrimp in a sour Filipino broth.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/sinigang-na-hipon-5-1796956376.jpg",
+        "item_id": 5,
+        "name": "Sinigang na Hipon",
+        "updated_at": "2026-12-11 03:32:56"
+    },
+    "id_8": {
+        "price": 150,
+        "description": "Seasonal fruit shake.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/fresh-fruit-shakes-8-1796956391.jpg",
+        "item_id": 8,
+        "name": "Fresh Fruit Shakes",
+        "updated_at": "2026-12-11 03:33:11"
+    },
+    "name_fresh fruit shakes": {
+        "price": 150,
+        "description": "Seasonal fruit shake.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/fresh-fruit-shakes-8-1796956391.jpg",
+        "item_id": 8,
+        "name": "Fresh Fruit Shakes",
+        "updated_at": "2026-12-11 03:33:11"
+    },
+    "id_7": {
+        "price": 220,
+        "description": "House cheesecake with halo-halo flavors.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/halo-halo-cheesecake-7-1796956408.jpg",
+        "item_id": 7,
+        "name": "Halo-Halo Cheesecake",
+        "updated_at": "2026-12-11 03:33:28"
+    },
+    "name_halo-halo cheesecake": {
+        "price": 220,
+        "description": "House cheesecake with halo-halo flavors.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/halo-halo-cheesecake-7-1796956408.jpg",
+        "item_id": 7,
+        "name": "Halo-Halo Cheesecake",
+        "updated_at": "2026-12-11 03:33:28"
+    },
+    "id_9": {
+        "price": 95,
+        "description": "Chilled house-brewed iced tea.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/iced-teas-9-1796956433.jpg",
+        "item_id": 9,
+        "name": "Iced Teas",
+        "updated_at": "2026-12-11 03:33:53"
+    },
+    "name_iced teas": {
+        "price": 95,
+        "description": "Chilled house-brewed iced tea.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/iced-teas-9-1796956433.jpg",
+        "item_id": 9,
+        "name": "Iced Teas",
+        "updated_at": "2026-12-11 03:33:53"
+    },
+    "id_14": {
+        "category": "Main Courses \/ Specialties",
+        "price": 350,
+        "description": "Finely chopped, sizzling pork seasoned with calamansi, onions, and chili, served with dipping sauce.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/pork-sisig-10-1796989484.png",
+        "is_custom_created": true,
+        "item_id": 14,
+        "name": "Pork Sisig",
+        "updated_at": "2026-12-11 12:44:44"
+    },
+    "name_pork sisig": {
+        "category": "Main Courses \/ Specialties",
+        "price": 350,
+        "description": "Finely chopped, sizzling pork seasoned with calamansi, onions, and chili, served with dipping sauce.",
+        "is_sold_out": 0,
+        "image": "assets\/images\/uploads\/pork-sisig-10-1796989484.png",
+        "is_custom_created": true,
+        "item_id": 14,
+        "name": "Pork Sisig",
+        "updated_at": "2026-12-11 12:44:44"
+    }
+}
